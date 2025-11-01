@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Project</title>
+    <link rel="stylesheet" href="CSS/project.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCWr3W6A==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="apple-touch-icon" sizes="180x180" href="favicon_io (5)/apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon_io (5)/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="favicon_io (5)/favicon-16x16.png">
+<link rel="manifest" href="favicon_io (5)/site.webmanifest">
+</head>
+<body onload="slider()">
+    <style>
+        .provide {
+    background: linear-gradient(rgba(54, 53, 53, 0.506), rgba(167, 90, 123, 0.531)),url(img/7.jpg); padding: 40px;}
+    .provide {
+        background-repeat: no-repeat;
+        background-attachment: fixed;
+        margin-left: 250px;
+    }
+    .price {
+    background: linear-gradient(rgba(54, 53, 53, 0.506), rgba(136, 77, 102, 0.416)),url(img/7.jpg); padding: 20px 0;}
+    .price {
+        background-repeat: no-repeat;
+        background-attachment: fixed;
+    }
+    </style>
+    <!--header-->
+    <nav>
+        <div class="navbar">
+            <div class="nav-bar">
+                <img src="img/logo-removebg-preview.png" alt="" height="200px" width="150px"><br><br>
+            <div class="nav-items"><a href="home.html" class="nav-link">Home</a></div>
+            <div class="nav-items"><a href="about.html" class="nav-link">About</a></div>
+            <div class="nav-items"><a href="services.html" class="nav-link">Services</a></div>
+            <div class="nav-items"><a href="page.html" class="nav-link">Pages</a></div>
+            <div class="nav-items"><a href="contact.html" class="nav-link">Contact</a></div>
+        </div>
+    </div>
+    </nav>
+    <!--Home-->
+    <section class="Home" id="Home">
+        <div class="relative">
+            <div class="absolute">
+                <h1 class="title">Beauty brings you <br>more Confident!!!</h1><br>
+                <!-- <h3 class="title2"><pre><b>     Welcome to our     </b></pre>Beauty Spot and Beauty Salon</h3> -->
+            </div>
+            <div class="banner">
+                <div class="slider">
+                    <img src="img/1.jpg" alt="" id="slideimg">
+                </div>    
+                
+                <div class="overlay">
+                    <h1>.</h1>
+                    <button type="button">Make an Appoinment</button>
+                </div>
+        
+            <!-- <button type="button">Make an Appoinment</button> -->
+            </div>
+        </div>
+        <script>
+            var slideimg = document.getElementById("slideimg");
+            var img = new Array (
+                "img/bg3.avif",
+                "img/12.jpg",
+                "img/10.jpg",
+                "img/5.jpg",
+                "img/30.jpg",
+                "img/14 - Copy.jpg",
+                "img/female-hairdresser-using-hairbrush-hair-dryer_329181-1929.jpg",
+                "img/bk.jpg",
+            );
+            var len = img.length;
+            var i = 0;
+
+            function slider(){
+                if(i > len-1){
+                    i = 0;
+                }
+                slideimg.src = img[i];
+                i++;
+                setTimeout('slider()',2000);
+            }
+        </script>
+    </section>
+         <!--Welcome-->
+     <section class="welcome">
+        <h1 class="section-title">Welcomee</h1>
+        <h2  class="section-title"><strong>Beauty Spot and Beauty Salon</strong></h2>
+        <div class="flex-container">
+            <div class="col-6">
+                <h3>Self Care</h3>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Maxime obcaecati aut nemo delectus totam odit distinctio culpa voluptatibus vero, tenetur, tempora quis esse libero ipsa est. Suscipit fugiat voluptate placeat quod labore, repellendus praesentium facere voluptas cum hic, officia Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptas illum, doloremque facilis, nisi laboriosam in id perspiciatis omnis sequi distinctio nobis tempore soluta officiis magni dolore odit excepturi delectus cumque. Repudiandae voluptatem dolorum modi fugit! Suscipit voluptate sint ipsa minus, officia explicabo, laborum rem nam, adipisci labore deserunt? Ipsum, laboriosam!</p>
+                <a href="about.html">Read More</a>
+            </div>
+            <div class="col-6">
+                <img src="img/27.jpg" alt="" width="100%" height="350px">
+            </div>
+        </div>
+    </section>
+        <!--Price offer-->
+        <section class="price">
+            <h1 class="section-title">We Provide</h1>
+            <div class="flex-row">
+                <div class="col-3">
+                    <div class="price-box">
+                        <h1>Facial</h1>
+                        <hr>
+                        <h2>500$</h2>
+                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Dicta temporibus ex saepe ipsum incidunt veniam voluptate quisquam culpa odio quasi, id error corporis eius?</p>
+                    </div>
+                </div>
+                <div class="col-3">
+                    <div class="price-box">
+                        <h1>Hair</h1>
+                        <hr>
+                        <h2>450$</h2>
+                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Dicta temporibus ex saepe ipsum incidunt veniam voluptate quisquam culpa odio quasi, id error corporis eius?</p>
+                    </div>
+                </div>
+                <div class="col-3">
+                    <div class="price-box">
+                        <h1>Pedicuer</h1>
+                        <hr>
+                        <h2>200$</h2>
+                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Dicta temporibus ex saepe ipsum incidunt veniam voluptate quisquam culpa odio quasi, id error corporis eius? </p>
+                    </div>
+                </div> 
+                <div class="col-3">
+                    <div class="price-box">
+                        <h1>Massage</h1>
+                        <hr>
+                        <h2>800$</h2>
+                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Dicta temporibus ex saepe ipsum incidunt veniam voluptate quisquam culpa odio quasi, id error corporis eius? </p>
+                    </div>
+                </div> 
+            </div>
+        </section>
+        <section class="blog">
+            <h1 class="section-title">Our Latest Blog</h1><br>
+            <div class="flex-container">
+                <div class="col-4">
+                    <img src="img/13.jpg" alt="" width="100%">
+                    <div class="padding">
+                        <h1>Donec sed teus enime</h1>
+                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Illo, ghbyfd 6tfrd optio?</p>
+                        </div>
+                </div>
+                <div class="col-4">
+                    <img src="img/2.jpg" alt="" width="100%">
+                    <div class="padding">
+                        <h1>It's enim ad minim aute</h1>
+                        <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Accusantium, dolorum?</p>
+                        </div>
+                </div>
+                <div class="col-4">
+                    <img src="img/girl.jpg" alt="" width="100%">
+                    <div class="padding">
+                        <h1>Ullamco laboris nisi uts</h1>
+                        <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Delectus, soluta!</p>
+                        </div>
+                </div>
+            </div>
+        </section>
+
+    <!--Footer-->
+    <footer>
+        <div class="block">
+            <div class="sec-about">
+                <h2>About us</h2>
+                <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Aliquid reprehenderit officiis assumenda quam vero, ea rerum labore voluptas aut quibusdam officia fugiat, maxime quos voluptatem libero ipsum. Repudiandae, praesentium sed!</p>
+                <br>
+                <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Ut ipsam nam officiis, placeat mollitia natus nemo maxime maiores quisquam sed cupiditate saepe! Et architecto, nostrum perspiciatis unde nulla voluptas qui!</p>
+            </div>
+            <div class="follow">
+                <h2>Follow us on</h2>
+                <ul>
+                    <li><a href="#"><i class="fa-brands fa-instagram"></i></a>Instagram</li>
+                    <li><a href="#"><i class="fa-brands fa-facebook"></i></a>Facebook</li>
+                    <li><a href="#"><i class="fa-brands fa-twitter"></i></a>Twitter</li>
+                    <li><a href="#"><i class="fa-brands fa-youtube"></i></a>Youtube</li>
+                </ul>
+            </div>
+            <div class="Sponcerd-by">
+                <h2>Sponcerd By</h2>
+                <ul>
+                    <li>KiKo Milano</li>
+                    <li>LoReal Paris</li>
+                    <li>Geurlain Vains</li>
+                    <li>Lancome Landon</li>
+                </ul>
+            </div>
+            <div class="Contact">
+                <h2>Contact Us</h2>
+                <ul class="info">
+                    <li>
+                        <i class="fa-solid fa-phone"></i>
+                        <p><a href="tel:+919875536923">Call</a></p>
+                    </li>
+                    <li>
+                        <i class="fa-solid fa-envelope"></i>
+                        <p><a href="mailto:beautysalon@123">Email</a></p>
+                    </li>
+                </ul>
+            </div>
+        </div> 
+    </footer>
+    <!--Copyright-->
+    <div class="copyright">
+        <hr>
+        <br>
+        <p>&#169; Copyright 2024 Beauty Salon | All Right are Reserved</p>
+    </div>
+    </section>
